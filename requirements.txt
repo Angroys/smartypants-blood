@@ -1,0 +1,2 @@
+# The original that run.py compares with
+smartypants==2.0.2
